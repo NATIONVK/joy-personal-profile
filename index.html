@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080817">
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="apple-touch-icon" href="./icon.svg">
 <meta name="description" content="Yeasien Ahmed — Joy. A personal journey through curiosity, dreams, statistics, code and creativity.">
 <meta property="og:title" content="Joy — Beyond the Ordinary"><meta property="og:description" content="A little universe of dreams, ideas and things I'm building.">
 <title>Joy — Beyond the Ordinary</title>
@@ -193,4 +198,5 @@ document.getElementById('quest-reset').addEventListener('click',()=>{questStars.
 const canvas=document.getElementById('stars'),ctx=canvas.getContext('2d');let w,h,stars=[];function resize(){w=canvas.width=innerWidth*devicePixelRatio;h=canvas.height=innerHeight*devicePixelRatio;stars=Array.from({length:Math.min(170,Math.floor(innerWidth/5))},()=>({x:Math.random()*w,y:Math.random()*h,r:Math.random()*1.5+.3,a:Math.random()*.7+.15,s:Math.random()*.18+.04}));}function draw(){ctx.clearRect(0,0,w,h);for(const p of stars){p.y-=p.s*devicePixelRatio;if(p.y<0)p.y=h;ctx.globalAlpha=p.a*(.6+.4*Math.sin(Date.now()*.001+p.x));ctx.fillStyle='#dcd8ff';ctx.beginPath();ctx.arc(p.x,p.y,p.r*devicePixelRatio,0,Math.PI*2);ctx.fill();}ctx.globalAlpha=1;requestAnimationFrame(draw);}resize();addEventListener('resize',resize);draw();show(0);
 })();
 </script>  <script src="joy-os.js" defer></script>
+<script src="pwa.js" defer></script>
 </body></html>
