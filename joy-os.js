@@ -8,7 +8,7 @@
   if(!pages.length||!top||!prev||!next)return;
   const titleOf=(page,index)=>{
     const heading=page.querySelector('h1,h2');
-    return heading?heading.textContent.replace(/\\s+/g,' ').trim():('Page '+(index+1));
+    return heading?heading.textContent.replace(/\s+/g,' ').trim():('Page '+(index+1));
   };
   const tools=document.createElement('div');
   tools.id='joy-os-tools';
