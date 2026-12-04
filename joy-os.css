@@ -1,0 +1,26 @@
+
+/* JOY.OS Phase 1 additions. Original styles remain untouched. */
+.joy-os-page .joy-os-note{font-size:.82rem;color:#aaa8c5;border-top:1px solid #ffffff18;padding-top:14px;margin-top:18px}
+.joy-os-feature{margin:16px 0;padding:20px;border:1px solid #b49aff55;border-radius:18px;background:linear-gradient(135deg,#b49aff12,#7df4e509)}
+.joy-os-feature b{display:block;font-size:1.08rem;margin:9px 0}
+.joy-os-feature small{display:block;color:var(--muted);line-height:1.75}
+.joy-os-label{font: .66rem 'DM Mono',monospace;letter-spacing:.16em;color:var(--cyan)}
+.joy-os-stack{padding-top:14px}
+#joy-os-tools{display:flex;align-items:center;gap:8px}
+#joy-os-toggle{min-height:40px;border:1px solid #b49aff66;border-radius:12px;padding:0 14px;background:#17152dcc;color:#f3f1ff;font:600 .78rem 'DM Mono',monospace;letter-spacing:.08em;cursor:pointer}
+#joy-os-toggle:hover,#joy-os-toggle:focus-visible{border-color:var(--cyan);box-shadow:0 0 20px #7df4e522;outline:none}
+#joy-os-panel{position:fixed;z-index:20;top:78px;right:max(16px,calc((100vw - 920px)/2));width:min(370px,calc(100vw - 32px));max-height:min(72vh,620px);overflow:auto;padding:18px;border:1px solid #b49aff66;border-radius:20px;background:#101024f5;box-shadow:0 24px 80px #000a;backdrop-filter:blur(18px)}
+#joy-os-panel[hidden]{display:none}
+.joy-os-panel-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px}
+.joy-os-panel-head strong{font: .76rem 'DM Mono',monospace;letter-spacing:.14em;color:var(--cyan)}
+#joy-os-close{width:40px;height:40px;border:1px solid #ffffff25;border-radius:11px;background:#ffffff0b;color:white;font-size:1.2rem;cursor:pointer}
+#joy-os-search{width:100%;min-height:46px;padding:0 13px;border:1px solid #ffffff2c;border-radius:12px;background:#ffffff0b;color:#fff;font: .9rem Manrope,sans-serif;outline:none}
+#joy-os-search:focus{border-color:var(--cyan);box-shadow:0 0 0 3px #7df4e51c}
+#joy-os-links{display:grid;gap:7px;margin-top:13px}
+.joy-os-link{display:flex;align-items:center;gap:12px;width:100%;min-height:46px;padding:9px 12px;border:1px solid #ffffff13;border-radius:12px;background:#ffffff08;color:#f3f1ff;text-align:left;font:500 .86rem Manrope,sans-serif;cursor:pointer}
+.joy-os-link:hover,.joy-os-link:focus-visible{border-color:#7df4e577;background:#7df4e50d;outline:none}
+.joy-os-link span{color:#7df4e5;font: .68rem 'DM Mono',monospace}
+#joy-os-empty{padding:15px 4px;color:var(--muted);font-size:.84rem}
+.joy-os-owner{margin-top:14px;padding:13px;border:1px dashed #f4df9a66;border-radius:12px;color:#d9d2ad;font-size:.76rem;line-height:1.65}
+.joy-os-owner b{display:block;color:var(--gold);margin-bottom:4px}
+@media(max-width:600px){#joy-os-panel{top:68px;right:12px;width:calc(100vw - 24px)}#joy-os-tools{gap:4px}.top{gap:10px}}
