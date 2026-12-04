@@ -24,3 +24,11 @@
 .joy-os-owner{margin-top:14px;padding:13px;border:1px dashed #f4df9a66;border-radius:12px;color:#d9d2ad;font-size:.76rem;line-height:1.65}
 .joy-os-owner b{display:block;color:var(--gold);margin-bottom:4px}
 @media(max-width:600px){#joy-os-panel{top:68px;right:12px;width:calc(100vw - 24px)}#joy-os-tools{gap:4px}.top{gap:10px}}
+
+/* JOY.OS Phase 2: install and network indicators. */
+#joy-os-network{display:inline-flex;align-items:center;min-height:38px;padding:0 9px;border:1px solid #7df4e544;border-radius:10px;color:var(--cyan);font: .62rem 'DM Mono',monospace;letter-spacing:.06em;white-space:nowrap}
+#joy-os-network[data-state="offline"]{border-color:#f4df9a66;color:var(--gold)}
+#joy-os-install{min-height:40px;padding:0 12px;border:1px solid #ff9bd577;border-radius:11px;background:#ff9bd511;color:#ffd3eb;font:600 .68rem 'DM Mono',monospace;letter-spacing:.06em;cursor:pointer}
+#joy-os-install:hover,#joy-os-install:focus-visible{border-color:var(--pink);box-shadow:0 0 18px #ff9bd533;outline:none}
+#joy-os-install[hidden]{display:none}
+@media(max-width:600px){#joy-os-network{min-height:34px;padding:0 6px;font-size:.55rem}#joy-os-install{min-height:36px;padding:0 8px;font-size:.58rem}#joy-os-toggle{padding:0 9px;font-size:.66rem}}

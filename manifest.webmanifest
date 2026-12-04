@@ -1,0 +1,19 @@
+{
+  "name": "JOY.OS | Personal Universe",
+  "short_name": "JOY.OS",
+  "description": "A cosmic personal universe of learning, research, projects and creativity.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#080817",
+  "theme_color": "#080817",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
