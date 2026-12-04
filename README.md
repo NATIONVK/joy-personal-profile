@@ -1,27 +1,31 @@
-# JOY — Personal Portfolio
+# JOY — Personal Digital Identity Website
 
-A responsive personal portfolio for **Yeasien Ahmed (Joy)**, built with vanilla HTML, CSS and JavaScript.
+A responsive, cosmic-themed personal website for Joy, built with HTML, CSS and vanilla JavaScript.
 
-## Highlights
-- Responsive layout for mobile, tablet and desktop
-- Dark visual theme with subtle motion and accessible reduced-motion support
-- About, interests, learning journey, projects and contact sections
-- Mobile navigation and scroll-reveal interactions
-- No build tools or framework required
+## Website sections
+- Personal introduction and philosophy
+- Academic journey with SSC, HSC and university details
+- Statistics and research interests, with no fabricated publications or findings
+- Programming, technology and selected repository links
+- Creative archive and a journal area with search and category filters
+- Future goals and verified contact links
+- Accessible navigation, reduced-motion support and responsive styling
+- Optional browser install/offline support. This remains a website, not a native Android app.
+
+## Updating content
+Edit the relevant sections in `index.html`. Journal entries can be added to the `posts` array in the journal script near the end of the file. Add only verified publications, milestones, project status and contact details.
 
 ## Run locally
-Open `index.html` in any modern browser.
+Open `index.html` in a modern browser. No build step is required.
 
-## Publish with GitHub Pages
-This repository includes a GitHub Actions workflow that publishes the site from the repository root whenever changes are pushed to `main`.
-
-If this is the first deployment, open **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. Then check the **Actions** tab for the deployment result.
+## GitHub Pages
+The `.github/workflows/deploy-pages.yml` workflow deploys the repository root when changes are pushed to `main`. The repository Pages source must be set to **GitHub Actions**. Check the Actions tab for the deployment result.
 
 ## Links
 - Repository: https://github.com/NATIONVK/joy-personal-profile
 - GitHub: https://github.com/NATIONVK
-- Contact: yeasienahmed65@gmail.com
+- Email: yeasienahmed65@gmail.com
 
 ---
-**YEASIEN AHMED · JOY**  
-*FIND YOUR OWN PATH*
+**JOY · PERSONAL DIGITAL IDENTITY**  
+*আমি যেমন, আমি তেমনি, আমি কোনো পরীক্ষার খাতা না।*
