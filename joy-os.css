@@ -32,3 +32,10 @@
 #joy-os-install:hover,#joy-os-install:focus-visible{border-color:var(--pink);box-shadow:0 0 18px #ff9bd533;outline:none}
 #joy-os-install[hidden]{display:none}
 @media(max-width:600px){#joy-os-network{min-height:34px;padding:0 6px;font-size:.55rem}#joy-os-install{min-height:36px;padding:0 8px;font-size:.58rem}#joy-os-toggle{padding:0 9px;font-size:.66rem}}
+
+/* JOY.OS Phase 3: keyboard access and inclusive progress feedback. */
+.joy-os-skip{position:absolute;z-index:40;top:8px;left:8px;padding:11px 15px;border:1px solid var(--cyan);border-radius:10px;background:#101024;color:#fff;transform:translateY(-160%);transition:transform .2s}
+.joy-os-skip:focus{transform:translateY(0);outline:2px solid var(--cyan);outline-offset:3px}
+:focus-visible{outline:2px solid var(--cyan);outline-offset:4px}
+#page-progress{position:relative}
+@media(prefers-reduced-motion:reduce){.joy-os-skip{transition:none}}
